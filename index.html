@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calculate Percentage To GPA</title><style>body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#17202a}label{display:block;margin:16px 0 6px;font-weight:bold}input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}button{margin-top:20px;padding:11px 22px;font-size:16px;cursor:pointer}#result{font-size:22px;font-weight:bold;margin-top:20px}</style></head><body>
+<h1>Calculate Percentage To GPA</h1>
+<p>GPA on a 4.0 scale = percentage / 25. For a fuller explanation, use this <a href="https://percentagedecreasecalculator.com/percentage-to-gpa/">percentage to gpa calculator</a>.</p>
+<label for="percentage">Percentage</label><input id="percentage" type="number" value="87.5" step="any" min="0" max="100">
+<button id="calculate" type="button">Calculate</button>
+<p id="result" aria-live="polite"></p>
+<script>document.getElementById('calculate').addEventListener('click',function(){var p=parseFloat(document.getElementById('percentage').value),o=document.getElementById('result');if(isNaN(p)||p<0||p>100){o.textContent='Please enter a percentage between 0 and 100.';return;}o.textContent='GPA: '+(p/25).toFixed(2)+' on a 4.0 scale';});</script>
+</body></html>
